@@ -101,7 +101,7 @@ pip install -r requirements.txt
 **6. Run the Streamlit application**
 
 ```bash
-streamlit run "iris_ prediction.py/app.py"
+streamlit run app/app.py
 ```
 
 The application will open in your browser.
